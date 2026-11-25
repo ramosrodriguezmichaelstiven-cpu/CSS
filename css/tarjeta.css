@@ -12,12 +12,17 @@
   color: var(--color-negro);
   font-size: 1.25rem;
   margin-bottom: 8px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  flex: 1 1 240px;
 }
 
 .card__description {
   color: var(--color-gris);
   font-size: 0.95rem;
   margin-bottom: 12px;
+  flex-grow: 1;
 }
 
 .card__price {
@@ -39,4 +44,17 @@
   padding: 4px 30px;
   transform: rotate(45deg);
   box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card__price-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 12px;
+}
+
+.card__price--original {
+  color: var(--color-gris);
+  font-size: 0.9rem;
+  text-decoration: line-through;
 }

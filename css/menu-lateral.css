@@ -43,3 +43,10 @@ aside ul li a:focus {
   outline-offset: 2px;
   background-color: #fff3cd;
 }
+
+aside {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado-grande);
+  min-width: 220px;
+}

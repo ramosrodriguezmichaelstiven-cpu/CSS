@@ -1,6 +1,8 @@
 @import url('css/tarjeta.css');
 @import url('css/botones.css');
 @import url('css/menu-lateral.css');
+@import url('css/header.css');
+@import url('css/footer.css');
 :root {
   --color: #d9534f;
   --color-negro: #000;
@@ -47,4 +49,26 @@ footer {
 footer ul li a {
   color: var(--color-gris);
   text-decoration: none;
+}
+
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-wrapper {
+  display: flex;
+  flex: 1;
+}
+
+.main {
+  flex: 1;
+}
+
+.catalogo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espaciado-grande);
+  align-items: stretch;
 }

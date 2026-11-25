@@ -24,3 +24,7 @@
 .btn--secundario:hover {
   background-color: #5a6268;
 }
+
+.card__button {
+  align-self: flex-start;
+}
