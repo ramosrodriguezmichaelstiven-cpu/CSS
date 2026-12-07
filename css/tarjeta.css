@@ -46,6 +46,52 @@
   box-shadow: 0 2px 4px rgba(0,0,0,0.1);
 }
 
+.card {
+  position: relative;
+  overflow: hidden;
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.card__title {
+  color: var(--color-negro);
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+}
+
+.card__description {
+  color: var(--color-gris);
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+  flex-grow: 1;
+}
+
+.card__price {
+  color: var(--color);
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+}
+
+.card--destacada::after {
+  content: "¡Oferta!";
+  position: absolute;
+  top: 15px;
+  right: -30px;
+  background-color: var(--color-mostaza);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 4px 30px;
+  transform: rotate(45deg);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
 .card__price-wrapper {
   display: flex;
   justify-content: space-between;
@@ -57,4 +103,10 @@
   color: var(--color-gris);
   font-size: 0.9rem;
   text-decoration: line-through;
+}
+
+@media (min-width: 900px) {
+  .card--destacada {
+    grid-column: span 2;
+  }
 }
